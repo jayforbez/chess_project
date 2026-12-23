@@ -20,3 +20,21 @@ Install via: `pip install -r requirements.txt`
 **1. The GUI (Human vs Agent or Agent vs Agent):**
 ```bash
 python -m gui.app
+
+## AI declaration
+
+This project was completed with the help of an AI assistant, Claude (Anthropic).
+It was used as follows:
+
+- **Planning:** turning the project plan into a task breakdown, a shared
+  interface contract and skeleton code for each partner.
+- **Code:** generating reference implementations that Partner B's files
+  (GUI, The Fortress, reference agent, tests) were developed from, and
+  suggesting fixes during integration and debugging.
+- **Setup help:** instructions for Git, GitHub and running the project on
+  Windows.
+
+All code was run and tested by the partners, and all AI-generated material
+was reviewed, edited and checked against our own code and match results.
+The design of each agent's strategy, and responsibility for the final
+submission, rest with the partners named above.
