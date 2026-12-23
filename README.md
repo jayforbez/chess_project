@@ -20,6 +20,7 @@ Install via: `pip install -r requirements.txt`
 **1. The GUI (Human vs Agent or Agent vs Agent):**
 ```bash
 python -m gui.app
+```
 
 ## AI declaration
 
